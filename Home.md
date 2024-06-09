@@ -1,4 +1,4 @@
-欢迎来到addurdisc wiki!
+欢迎来到addurdisc wiki! ————
 Welcome to the addurdisc wiki!
 
 ***
